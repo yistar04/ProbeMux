@@ -4,9 +4,9 @@
   "description": "Probe once. Configure everywhere. Evidence-first endpoint capability probing for coding agents.",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jiezeng2004-design/ProbeMux.git"
+    "url": "git+https://github.com/yistar04/ProbeMux.git"
   },
-  "homepage": "https://github.com/jiezeng2004-design/ProbeMux",
+  "homepage": "https://github.com/yistar04/ProbeMux",
   "type": "module",
   "engines": {
     "node": ">=22.18"
